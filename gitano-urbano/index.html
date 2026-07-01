@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gitano Urbano | Cat&aacute;logo Exclusivo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado / Navbar -->
+    <header>
+        <div class="logo">GITANO URBANO</div>
+        <nav>
+            <a href="#alpaca">Prendas y Arte</a>
+            <a href="#bolsos">Bolsos y Cuero</a>
+            <a href="#joyas">Joyer&iacute;a de Autor</a>
+            <a href="#piedras">Gemas y Piedras</a>
+            <a href="#sets">Sets Coordinados</a>
+            <a href="#ubicacion">Ubicaci&oacute;n</a>
+        </nav>
+    </header>
+
+    <!-- Banner Principal con Carrusel de Imágenes -->
+    <section class="banner-carrusel">
+        <div class="carrusel-contenedor">
+            <div class="diapositiva activa">
+                <img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.29 (1).jpg" alt="Banner 1">
+                <div class="banner-texto">
+                    <h1>Conexi&oacute;n Ancestral, Estilo Urbano</h1>
+                    <p>Explora nuestra colecci&oacute;n exclusiva de artesan&iacute;as en alpaca y joyer&iacute;a de autor.</p>
+                </div>
+            </div>
+            <div class="diapositiva">
+                <img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.13.jpeg" alt="Banner 2">
+                <div class="banner-texto">
+                    <h1>Bolsos de Dise&ntilde;o &Uacute;nico</h1>
+                    <p>Textiles tradicionales combinados con la resistencia del dise&ntilde;o moderno.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carrusel-btn prev" onclick="cambiarDiapositiva(-1)">&#10094;</button>
+        <button class="carrusel-btn next" onclick="cambiarDiapositiva(1)">&#10095;</button>
+    </section>
+
+    <main class="contenedor">
+
+        <!-- ================= SECCIÓN 1: ALPACA Y ARTE ================= -->
+        <h2 id="alpaca" class="titulo-seccion">Prendas y Arte en Alpaca</h2>
+        <div class="grid-catalogo">
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.29.jpg" alt="Alpaca"></div>
+                <h3>Adornos de Alpaca Tradicional</h3>
+                <p class="descripcion">Figuras tejidas artesanalmente con fibra fina de alpaca de exportaci&oacute;n.</p>
+                <span class="precio">Bs. 250</span>
+                <a href="https://wa.me/59168158703?text=Hola!%20Me%20interesa%20el%20Adorno%20de%20Alpaca" target="_blank" class="btn-contacto">Consultar por WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.29 (1).jpg" alt="Identidad"></div>
+                <h3>Colecci&oacute;n Identidad Urbana</h3>
+                <p class="descripcion">Dise&ntilde;os de alta costura y de temporada con sello Gitano Urbano.</p>
+                <span class="precio">Bs. 890</span>
+                <a href="https://wa.me/59168158703?text=Hola!%20Me%20interesa%20la%20Coleccion%20Identidad" target="_blank" class="btn-contacto">Consultar por WhatsApp</a>
+            </div>
+        </div>
+
+
+        <!-- ================= SECCIÓN 2: BOLSOS, MORRALES Y SOBRES ================= -->
+        <h2 id="bolsos" class="titulo-seccion">Bolsos, Morrales y Carteras de Dise&ntilde;o</h2>
+        <div class="grid-catalogo">
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.13.jpeg" alt="Bolso Senda Ocre"></div>
+                <h3>Bolso Senda Andina Ocre</h3>
+                <p class="descripcion">Combinaci&oacute;n de cuero leg&iacute;timo seleccionado con aguayo tradicional mostaza.</p>
+                <span class="precio">Bs. 680</span>
+                <a href="https://wa.me/59168158703?text=Bolso%20Senda%20Andina" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.14.jpeg" alt="Gantín Andino"></div>
+                <h3>Gant&iacute;n de Mano Andino</h3>
+                <p class="descripcion">Bolso plano de mano de alta gama texturizado con manta artesanal rojiza.</p>
+                <span class="precio">Bs. 420</span>
+                <a href="https://wa.me/59168158703?text=Gantin%20de%20Mano" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.15 (1).jpeg" alt="Morral Repujado"></div>
+                <h3>Morral R&uacute;stico Repujado</h3>
+                <p class="descripcion">Cuero genuino labrado &amp; tallado minuciosamente a mano con solapa textil.</p>
+                <span class="precio">Bs. 490</span>
+                <a href="https://wa.me/59168158703?text=Morral%20Rustico" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.15.jpeg" alt="Cartera Violeta"></div>
+                <h3>Cartera Minimalista Violeta</h3>
+                <p class="descripcion">Asas estilizadas de hombro en un color magenta vibrante de cuero premium.</p>
+                <span class="precio">Bs. 560</span>
+                <a href="https://wa.me/59168158703?text=Cartera%20Violeta" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.16 (1).jpeg" alt="Riñonera"></div>
+                <h3>Ri&ntilde;onera Repujada Cl&aacute;sica</h3>
+                <p class="descripcion">Morral compacto de cintura exclusivo en cuero repujado oscuro pesado.</p>
+                <span class="precio">Bs. 350</span>
+                <a href="https://wa.me/59168158703?text=Rinonera%20Repujada" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.16.jpeg" alt="Estuche Marrón"></div>
+                <h3>Estuche de Cintura Marr&oacute;n</h3>
+                <p class="descripcion">Portaobjeto de alta resistencia en cuero para llevar en el cintur&oacute;n.</p>
+                <span class="precio">Bs. 320</span>
+                <a href="https://wa.me/59168158703?text=Estuche%20Cintura" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.18 (1).jpeg" alt="Tote Bag Mestizo"></div>
+                <h3>Tote Bag Mestizo Tierra</h3>
+                <p class="descripcion">Estructura amplia rectangular de gran capacidad con base reforzada de cuero.</p>
+                <span class="precio">Bs. 650</span>
+                <a href="https://wa.me/59168158703?text=Tote%20Bag%20Mestizo" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.18.jpeg" alt="Bolso Semiluna"></div>
+                <h3>Bolso Semiluna Rosas</h3>
+                <p class="descripcion">Detalle central con bordado floral fino y acabados premium en telar de alta densidad.</p>
+                <span class="precio">Bs. 580</span>
+                <a href="https://wa.me/59168158703?text=Bolso%20Semiluna" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.19.jpeg" alt="Sobre Abanico"></div>
+                <h3>Sobre Abanico de Cuero</h3>
+                <p class="descripcion">Cartera de mano de dise&ntilde;o vanguardista plegada con refinadas costuras.</p>
+                <span class="precio">Bs. 410</span>
+                <a href="https://wa.me/59168158703?text=Sobre%20Abanico" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.19 (4).jpg" alt="Sobre Negro Oro"></div>
+                <h3>Sobre Ejecutivo Bordado Negro</h3>
+                <p class="descripcion">Estuche plano de gala con hilos dorados e ic&oacute;nico motivo de cam&eacute;lido.</p>
+                <span class="precio">Bs. 390</span>
+                <a href="https://wa.me/59168158703?text=Sobre%20Bordado%20Negro" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.32.jpeg" alt="Neceser Bolivia"></div>
+                <h3>Neceser Gitano de Viaje</h3>
+                <p class="descripcion">Estuche amplio de tela negra con bordado folcl&oacute;rico "Bolivia" estilizado.</p>
+                <span class="precio">Bs. 220</span>
+                <a href="https://wa.me/59168158703?text=Neceser%20Gitano" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (3).jpg" alt="Bolso de Cuero Grande"></div>
+                <h3>Morral Urbano de Cuero Grande</h3>
+                <p class="descripcion">Estructura r&iacute;gida premium de cuero con asas reforzadas y bordes oscurecidos a fuego.</p>
+                <span class="precio">Bs. 790</span>
+                <a href="https://wa.me/59168158703?text=Morral%20Urbano%20Cuero%20Grande" target="_blank" class="btn-contacto">WhatsApp</a>
+            </div>
+        </div>
+
+
+        <!-- ================= SECCIÓN 3: JOYERÍA DE AUTOR (BOLIVIANITA Y PLATA 950) ================= -->
+        <h2 id="joyas" class="titulo-seccion">Medallones y Joyer&iacute;a de Autor (Plata 950 y Bolivianita)</h2>
+        <div class="grid-catalogo">
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.25 (1).jpg" alt="Dije Corazón"></div>
+                <h3>Dije Coraz&oacute;n Imperial</h3>
+                <p class="descripcion">Gema de aut&eacute;ntica Bolivianita facetada en forma de coraz&oacute;n, montada en fina Plata 950.</p>
+                <span class="precio">Bs. 520</span>
+                <a href="https://wa.me/59168158703?text=Dije%20Corazón%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.25.jpg" alt="Dije Gota"></div>
+                <h3>Dije Gota Suprema</h3>
+                <p class="descripcion">Majestuosa Bolivianita natural en corte gota, engastada de forma artesanal en Plata 950.</p>
+                <span class="precio">Bs. 490</span>
+                <a href="https://wa.me/59168158703?text=Dije%20Gota%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.27.jpg" alt="Dije Ovalado"></div>
+                <h3>Medall&oacute;n Ancestral Sublime</h3>
+                <p class="descripcion">Pieza de colecci&oacute;n con un gran cabuj&oacute;n central de Bolivianita y filigrana en Plata 950.</p>
+                <span class="precio">Bs. 580</span>
+                <a href="https://wa.me/59168158703?text=Medallon%20Ancestral%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.19 (1).jpeg" alt="Colgante Inti"></div>
+                <h3>Colgante Orfebrer&iacute;a Inti</h3>
+                <p class="descripcion">Fina orfebrer&iacute;a andina calada en Plata 950 con incrustaciones selectas de Bolivianita bi-color.</p>
+                <span class="precio">Bs. 620</span>
+                <a href="https://wa.me/59168158703?text=Colgante%20Inti%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.19 (2).jpeg" alt="Medallón Mosaico"></div>
+                <h3>Medall&oacute;n Mosaico Leyenda</h3>
+                <p class="descripcion">Espectacular trabajo de micro-mosaicos combinando Bolivianita genuina y Plata de Ley 950.</p>
+                <span class="precio">Bs. 640</span>
+                <a href="https://wa.me/59168158703?text=Medallon%20Mosaico%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.19 (3).jpeg" alt="Chacana Mosaico"></div>
+                <h3>Dije Chacana Luxury</h3>
+                <p class="descripcion">Cruz Andina m&iacute;stica de Plata 950 con incrustaci&oacute;n maestra de fragmentos de Bolivianita pura.</p>
+                <span class="precio">Bs. 670</span>
+                <a href="https://wa.me/59168158703?text=Chacana%20Luxury%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+        </div>
+
+
+        <!-- ================= SECCIÓN 4: ANILLOS Y PIEDRAS SUELTAS ================= -->
+        <h2 id="piedras" class="titulo-seccion">Gemas Especiales y Alta Aniller&iacute;a</h2>
+        <div class="grid-catalogo">
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.24.jpg" alt="Anillo Filigrana"></div>
+                <h3>Anillo Filigrana Real</h3>
+                <p class="descripcion">Corona ovalada labrada meticulosamente en Plata 950 con destellos &uacute;nicos.</p>
+                <span class="precio">Bs. 390</span>
+                <a href="https://wa.me/59168158703?text=Anillo%20Filigrana%20Real" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.24 (1).jpg" alt="Anillo Búho"></div>
+                <h3>Anillo B&uacute;ho Tot&eacute;mico</h3>
+                <p class="descripcion">Escultura fina de Plata 950 pulida con piedra natural central de alta pureza.</p>
+                <span class="precio">Bs. 420</span>
+                <a href="https://wa.me/59168158703?text=Anillo%20Buho%20Totemico" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.26.jpg" alt="Anillo Navette Realeza"></div>
+                <h3>Anillo Navette Realeza</h3>
+                <p class="descripcion">Corte rombo estilizado con un imponente cristal carm&iacute;n engastado en Plata de Ley.</p>
+                <span class="precio">Bs. 380</span>
+                <a href="https://wa.me/59168158703?text=Anillo%20Navette%20Realeza" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.28.jpg" alt="Anillo Corona de Hojas"></div>
+                <h3>Anillo Corona de Hojas</h3>
+                <p class="descripcion">Dise&ntilde;o calado continuo de Plata 950 que abraza el dedo con sutil delicadeza.</p>
+                <span class="precio">Bs. 340</span>
+                <a href="https://wa.me/59168158703?text=Anillo%20Corona%20Hojas" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+
+            <!-- Cabujones -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (4).jpg" alt="Gema Sodalita"></div>
+                <h3>Sodalita Cuadrada Pulida</h3>
+                <p class="descripcion">Corte cushion selecto con intensas vetas org&aacute;nicas azul profundo.</p>
+                <span class="precio">Bs. 290</span>
+                <a href="https://wa.me/59168158703?text=Gema%20Sodalita%20Cuadrada" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (5).jpg" alt="Cuarzo Dendrítico"></div>
+                <h3>Cuarzo Dendr&iacute;tico Gota</h3>
+                <p class="descripcion">Cristal premium extra-limpio con incrustaciones internas tipo ramas paisajistas.</p>
+                <span class="precio">Bs. 320</span>
+                <a href="https://wa.me/59168158703?text=Cuarzo%20Dendritico%20Gota" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (6).jpg" alt="Malaquita"></div>
+                <h3>Malaquita Rombo Premium</h3>
+                <p class="descripcion">L&iacute;neas conc&eacute;ntricas perfectas e hipn&oacute;ticas de intenso color verde selv&aacute;tico.</p>
+                <span class="precio">Bs. 350</span>
+                <a href="https://wa.me/59168158703?text=Malaquita%20Rombo" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (7).jpg" alt="Ágata"></div>
+                <h3>&Aacute;gata Verde Musgo</h3>
+                <p class="descripcion">Tonalidades transl&uacute;cidas de gran belleza ideal para piezas exclusivas de colecci&oacute;n.</p>
+                <span class="precio">Bs. 280</span>
+                <a href="https://wa.me/59168158703?text=Agata%20Verde%20Musgo" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.02.22 (8).jpg" alt="Cuarzo Paisaje"></div>
+                <h3>Cuarzo Paisaje Ovalado</h3>
+                <p class="descripcion">Gema macro pulida a espejo con un micro-panorama natural atrapado.</p>
+                <span class="precio">Bs. 310</span>
+                <a href="https://wa.me/59168158703?text=Cuarzo%20Paisaje%20Ovalado" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+
+            <!-- Cabujones lote inferior -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (1).jpg" alt="Obsidiana"></div>
+                <h3>Obsidiana Gota de Noche</h3>
+                <p class="descripcion">Cristal volc&aacute;nico negro s&oacute;lido absotulo, pulido magistralmente en gota.</p>
+                <span class="precio">Bs. 290</span>
+                <a href="https://wa.me/59168158703?text=Obsidiana%20Gota%20Negra" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (2).jpg" alt="Sodalita Redonda"></div>
+                <h3>Sodalita Suprema Azul</h3>
+                <p class="descripcion">Corte oval redondo sim&eacute;trico perfecto para alta joyer&iacute;a personalizada.</p>
+                <span class="precio">Bs. 270</span>
+                <a href="https://wa.me/59168158703?text=Sodalita%20Suprema" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (3).jpg" alt="Cuarzo Claro"></div>
+                <h3>Cuarzo Dendr&iacute;tico Claro</h3>
+                <p class="descripcion">Impecable contraste de fondo cristalino purificado con marcas dendr&iacute;ticas oscuras.</p>
+                <span class="precio">Bs. 310</span>
+                <a href="https://wa.me/59168158703?text=Cuarzo%20Dendritico%20Claro" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (5).jpg" alt="Labradorita"></div>
+                <h3>Labradorita Destello Azul</h3>
+                <p class="descripcion">Gema premium con una labradorescencia iridiscente azul espectral de alta gama.</p>
+                <span class="precio">Bs. 370</span>
+                <a href="https://wa.me/59168158703?text=Labradorita%20Destello" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (6).jpg" alt="Jaspe"></div>
+                <h3>Jaspe Oce&aacute;nico Verde</h3>
+                <p class="descripcion">Patrones circulares perfectos en matices verdes, terracotas y cremas pulidas.</p>
+                <span class="precio">Bs. 290</span>
+                <a href="https://wa.me/59168158703?text=Jaspe%20Oceanico" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (7).jpg" alt="Cuarzo Rutilado"></div>
+                <h3>Cuarzo Rutilado Dorado</h3>
+                <p class="descripcion">Inclusiones aciculares de fin&iacute;simos hilos de rutilo de oro puro encapsulados.</p>
+                <span class="precio">Bs. 365</span>
+                <a href="https://wa.me/59168158703?text=Cuarzo%20Rutilado" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 14.26.17 (8).jpg" alt="Ónix"></div>
+                <h3>&Oacute;nix Negro Pulido</h3>
+                <p class="descripcion">Gema mineral l&iacute;mpida, s&oacute;lida y elegante cortada en l&aacute;grima perfecta.</p>
+                <span class="precio">Bs. 260</span>
+                <a href="https://wa.me/59168158703?text=Onix%20Negro" target="_blank" class="btn-contacto">Consultar</a>
+            </div>
+        </div>
+
+
+        <!-- ================= SECCIÓN 5: SETS EXCLUSIVOS EN PLATA Y BOLIVIANITA ================= -->
+        <h2 id="sets" class="titulo-seccion">Sets Coordinados (Plata 950 y Bolivianita)</h2>
+        <div class="grid-catalogo">
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-29 at 18.53.26 (1).jpg" alt="Set Floral Mosaico"></div>
+                <h3>Set Floral Bolivianita</h3>
+                <p class="descripcion">Juego premium de dije y aretes circulares con incrustaciones de Bolivianita en Plata 950.</p>
+                <span class="precio">Bs. 780</span>
+                <a href="https://wa.me/59168158703?text=Hola!%20Me%20interesa%20el%20Set%20Floral%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.20 (1).jpeg" alt="Trio Aretes"></div>
+                <h3>Tr&iacute;o de Aretes Realeza</h3>
+                <p class="descripcion">Set de tres piezas finas de Plata 950 texturizada con micro engarces de Bolivianita purificada.</p>
+                <span class="precio">Bs. 480</span>
+                <a href="https://wa.me/59168158703?text=Trio%20de%20Aretes%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.20.jpeg" alt="Set Solsticio"></div>
+                <h3>Set Medall&oacute;n Solsticio</h3>
+                <p class="descripcion">Dije rectangular labrado en Plata 950 con gemas de Bolivianita a juego sobre cadena de eslabones.</p>
+                <span class="precio">Bs. 690</span>
+                <a href="https://wa.me/59168158703?text=Set%20Solsticio%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.21 (1).jpeg" alt="Duo Filigrana"></div>
+                <h3>D&uacute;o Elegancia Filigrana</h3>
+                <p class="descripcion">Par de aretes circulares calados de precisi&oacute;n extrema en Plata 950 y sutiles destellos.</p>
+                <span class="precio">Bs. 390</span>
+                <a href="https://wa.me/59168158703?text=Duo%20Filigrana%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.21 (2).jpeg" alt="Set Gota"></div>
+                <h3>Set Gota Espejo Imperial</h3>
+                <p class="descripcion">Juego coordinado de aretes y dije de Plata 950 coronado con espectaculares Bolivianitas corte l&aacute;grima.</p>
+                <span class="precio">Bs. 740</span>
+                <a href="https://wa.me/59168158703?text=Set%20Gota%20Espejo%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.21 (3).jpeg" alt="Set Corazón Plata"></div>
+                <h3>Set Coraz&oacute;n Eterno</h3>
+                <p class="descripcion">Aretes y dije de Plata de Ley 950 con Bolivianitas talladas en un rom&aacute;ntico formato de coraz&oacute;n.</p>
+                <span class="precio">Bs. 790</span>
+                <a href="https://wa.me/59168158703?text=Set%20Corazon%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="imagenes/WhatsApp Image 2026-06-30 at 15.15.21.jpeg" alt="Set Gotas Altiplano"></div>
+                <h3>Set Gotas del Altiplano</h3>
+                <p class="descripcion">Aretes y dije de Plata 950 con incrustaciones facetadas de Bolivianita en su m&aacute;xima expresi&oacute;n tricolor.</p>
+                <span class="precio">Bs. 720</span>
+                <a href="https://wa.me/59168158703?text=Set%20Gotas%20Bolivianita%20Plata%20950" target="_blank" class="btn-contacto">Consultar Set</a>
+            </div>
+        </div>
+
+
+        <!-- ================= SECCIÓN 6: MAPA Y UBICACIÓN CON QR ================= -->
+        <h2 id="ubicacion" class="titulo-seccion">Nuestra Ubicaci&oacute;n</h2>
+        <div class="seccion-mapa" style="text-align: center; padding: 20px 0;">
+            <p style="margin-bottom: 20px; color: #333; font-weight: bold; font-size: 18px;">Ver mapa o escanea la ubicaci&oacute;n</p>
+            <div style="margin-bottom: 20px;">
+                <img src="imagenes/ubicacion.jpg" alt="QR Ubicación" style="width: 220px; height: 220px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border: 1px solid #ddd;">
+            </div>
+            <div style="max-width: 400px; margin: 0 auto;">
+                <a href="https://share.google/jReGXiGwxYQQ1MlPS" target="_blank" style="display: block; background-color: #d4af37; color: #111; text-decoration: none; padding: 18px; font-weight: bold; font-size: 16px; border-radius: 6px; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);">
+                    ?? VER UBICACI&Oacute;N EXACTA EN GOOGLE MAPS
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gitano Urbano. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        let indiceDiapositiva = 0;
+        const diapositivas = document.querySelectorAll('.diapositiva');
+        function cambiarDiapositiva(direccion) {
+            diapositivas[indiceDiapositiva].classList.remove('activa');
+            indiceDiapositiva += direccion;
+            if (indiceDiapositiva >= diapositivas.length) { indiceDiapositiva = 0; }
+            if (indiceDiapositiva < 0) { indiceDiapositiva = diapositivas.length - 1; }
+            diapositivas[indiceDiapositiva].classList.add('activa');
+        }
+        setInterval(() => cambiarDiapositiva(1), 5000);
+    </script>
+</body>
+</html>
