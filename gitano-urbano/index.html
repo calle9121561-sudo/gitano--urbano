@@ -380,37 +380,30 @@
         </div>
 
 
-        <!-- ================= SECCIÓN 6: MAPA Y UBICACIÓN CON QR ================= -->
-        <h2 id="ubicacion" class="titulo-seccion">Nuestra Ubicaci&oacute;n</h2>
-        <div class="seccion-mapa" style="text-align: center; padding: 20px 0;">
-            <p style="margin-bottom: 20px; color: #333; font-weight: bold; font-size: 18px;">Ver mapa o escanea la ubicaci&oacute;n</p>
-            <div style="margin-bottom: 20px;">
-                <img src="imagenes/ubicacion.jpg" alt="QR Ubicación" style="width: 220px; height: 220px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border: 1px solid #ddd;">
-            </div>
-            <div style="max-width: 400px; margin: 0 auto;">
-                <a href="https://share.google/jReGXiGwxYQQ1MlPS" target="_blank" style="display: block; background-color: #d4af37; color: #111; text-decoration: none; padding: 18px; font-weight: bold; font-size: 16px; border-radius: 6px; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);">
-                    ?? VER UBICACI&Oacute;N EXACTA EN GOOGLE MAPS
-                </a>
-            </div>
-        </div>
+        <!-- ================= SECCIÓN 6: SUCURSALES Y UBICACIONES ================= -->
+<h2 id="sucursales" class="titulo-seccion">Nuestras Sucursales</h2>
+<div class="grid-sucursales">
+    <!-- Sucursal La Paz -->
+    <div class="tarjeta-sucursal">
+        <h3>La Paz</h3>
+        <p>?? Zona Central, Calle Sagárnaga #123</p>
+        <p>?? Teléfono: +591 2 2456789</p>
+        <a href="https://maps.app.goo.gl/..." target="_blank" class="btn-contacto">Ver mapa</a>
+    </div>
 
-    </main>
+    <!-- Sucursal Santa Cruz -->
+    <div class="tarjeta-sucursal">
+        <h3>Santa Cruz</h3>
+        <p>?? Equipetrol, Calle 3 Este #456</p>
+        <p>?? Teléfono: +591 3 3456789</p>
+        <a href="https://maps.app.goo.gl/..." target="_blank" class="btn-contacto">Ver mapa</a>
+    </div>
 
-    <footer>
-        <p>&copy; 2026 Gitano Urbano. Todos los derechos reservados.</p>
-    </footer>
-
-    <script>
-        let indiceDiapositiva = 0;
-        const diapositivas = document.querySelectorAll('.diapositiva');
-        function cambiarDiapositiva(direccion) {
-            diapositivas[indiceDiapositiva].classList.remove('activa');
-            indiceDiapositiva += direccion;
-            if (indiceDiapositiva >= diapositivas.length) { indiceDiapositiva = 0; }
-            if (indiceDiapositiva < 0) { indiceDiapositiva = diapositivas.length - 1; }
-            diapositivas[indiceDiapositiva].classList.add('activa');
-        }
-        setInterval(() => cambiarDiapositiva(1), 5000);
-    </script>
-</body>
-</html>
+    <!-- Sucursal Potosí -->
+    <div class="tarjeta-sucursal">
+        <h3>Potosí</h3>
+        <p>?? Zona Colonial, Calle Bolívar #789</p>
+        <p>?? Teléfono: +591 2 6223456</p>
+        <a href="https://maps.app.goo.gl/..." target="_blank" class="btn-contacto">Ver mapa</a>
+    </div>
+</div>
